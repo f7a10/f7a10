@@ -1,10 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="210" viewBox="0 0 480 210">
-<rect x="1" y="1" width="478" height="208" rx="16" fill="#0b1220" stroke="#ffffff" stroke-opacity=".08"/>
-<rect x="1" y="1" width="478" height="5" rx="2" fill="#f472b6"/>
-<g font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif">
-<text x="28" y="48" font-size="13" font-weight="600" fill="#f472b6">Computer Vision · Team project</text>
-<text x="28" y="80" font-size="24" font-weight="700" fill="#e6edf7">Dara'a</text>
-<text x="28" y="112" font-size="15" fill="#8b9bb4">Detects violent incidents in video in real</text><text x="28" y="134" font-size="15" fill="#8b9bb4">time.</text><rect x="28" y="160" width="101.4" height="26" rx="13" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/><text x="78.7" y="177.5" text-anchor="middle" font-size="12.5" fill="#e6edf7">MobileNetV2</text><rect x="137.4" y="160" width="49.6" height="26" rx="13" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/><text x="162.20000000000002" y="177.5" text-anchor="middle" font-size="12.5" fill="#e6edf7">LSTM</text><rect x="195.0" y="160" width="94.0" height="26" rx="13" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/><text x="242.0" y="177.5" text-anchor="middle" font-size="12.5" fill="#e6edf7">TensorFlow</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="356" viewBox="0 0 480 356">
+<defs>
+<clipPath id="c"><rect width="480" height="356" rx="16"/></clipPath>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#ffffff" fill-opacity=".12"/></pattern>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0b1220" stop-opacity="0"/><stop offset="1" stop-color="#0b1220" stop-opacity=".85"/></linearGradient>
+</defs>
+<g clip-path="url(#c)">
+<rect width="480" height="356" fill="#0b1220"/>
+<rect width="480" height="150" fill="#f472b6" fill-opacity=".16"/><rect width="480" height="150" fill="url(#dots)"/><circle cx="240.0" cy="75.0" r="70" fill="#f472b6" fill-opacity=".18"/><g transform="translate(196.0 31.0) scale(2)"><rect width="44" height="44" rx="12" fill="#f472b6"/><path d="M22 7L34 12V21C34 29 29 34 22 37C15 34 10 29 10 21V12Z" fill="none" stroke="#0b1220" stroke-width="2.6" stroke-linejoin="round"/><path d="M22 15V24M22 29V29.5" stroke="#0b1220" stroke-width="3" stroke-linecap="round"/></g>
+<rect width="480" height="150" fill="url(#fade)"/>
+<rect y="150" width="480" height="3" fill="#f472b6"/>
 </g>
-<g transform="translate(392 26)" fill="none" stroke="#f472b6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M30 4L56 48H4Z"/><path d="M30 20V32M30 40V40.5"/></g>
+<rect x=".5" y=".5" width="479" height="355" rx="16" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+<g transform="translate(24 174)"><rect width="44" height="44" rx="12" fill="#f472b6"/><path d="M22 7L34 12V21C34 29 29 34 22 37C15 34 10 29 10 21V12Z" fill="none" stroke="#0b1220" stroke-width="2.6" stroke-linejoin="round"/><path d="M22 15V24M22 29V29.5" stroke="#0b1220" stroke-width="3" stroke-linecap="round"/></g>
+<g font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif">
+<text x="80" y="190" font-size="12.5" font-weight="600" fill="#f472b6">Computer Vision · Team project</text>
+<text x="80" y="216" font-size="23" font-weight="700" fill="#e6edf7">Dara'a</text>
+<text x="24" y="260" font-size="14.5" fill="#8b9bb4">Detects violent incidents in video in real time.</text><rect x="24" y="308" width="101.4" height="26" rx="13" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/><text x="74.7" y="325.5" text-anchor="middle" font-size="12.5" fill="#e6edf7">MobileNetV2</text><rect x="133.4" y="308" width="49.6" height="26" rx="13" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/><text x="158.20000000000002" y="325.5" text-anchor="middle" font-size="12.5" fill="#e6edf7">LSTM</text><rect x="191.0" y="308" width="94.0" height="26" rx="13" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/><text x="238.0" y="325.5" text-anchor="middle" font-size="12.5" fill="#e6edf7">TensorFlow</text>
+</g>
 </svg>

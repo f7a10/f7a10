@@ -1,6 +1,6 @@
-<img src="assets/banner.svg" width="100%" alt="Fahad Alghamdi, AI Engineer in Riyadh">
+<img src="assets/banner.svg" width="100%" alt="Fahad Alghamdi, AI Engineer">
 
-Independent AI engineer. I build AI agents and LLM apps that hold up on real data. Previously AI Engineer at **EyeGo.AI**. Open to AI roles.
+Independent AI engineer. I build AI agents and LLM apps that hold up on real data. Previously AI Engineer at **EyeGo.AI**.
 
 ### Selected projects
 
