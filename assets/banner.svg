@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#151534"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#a78bfa" stop-opacity=".45"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity=".07"/></pattern>
+<style>
+.flow{stroke-dasharray:5 7;animation:d 1.6s linear infinite}
+.pulse{animation:p 2.4s ease-in-out infinite;transform-origin:900px 160px}
+@keyframes d{to{stroke-dashoffset:-24}}
+@keyframes p{50%{opacity:.5}}
+@media (prefers-reduced-motion:reduce){.flow,.pulse{animation:none}}
+</style>
+</defs>
+<rect width="1200" height="320" rx="18" fill="url(#g)"/>
+<rect width="1200" height="320" rx="18" fill="url(#dots)"/>
+<g font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif">
+<text x="64" y="118" font-size="56" font-weight="700" fill="#e6edf7">Fahad Alghamdi</text>
+<text x="66" y="162" font-size="24" fill="#8b9bb4">AI Engineer  ·  Riyadh</text>
+<g font-size="16" font-weight="600">
+<rect x="64" y="200" width="112" height="38" rx="19" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".6"/>
+<text x="120" y="224" text-anchor="middle" fill="#a78bfa">AI Agents</text>
+<rect x="188" y="200" width="128" height="38" rx="19" fill="#38bdf8" fill-opacity=".12" stroke="#38bdf8" stroke-opacity=".5"/>
+<text x="252" y="224" text-anchor="middle" fill="#38bdf8">LLMs &amp; RAG</text>
+<rect x="328" y="200" width="168" height="38" rx="19" fill="#4ade80" fill-opacity=".12" stroke="#4ade80" stroke-opacity=".5"/>
+<text x="412" y="224" text-anchor="middle" fill="#4ade80">Machine Learning</text>
+</g>
+<circle cx="900" cy="160" r="110" fill="url(#glow)"/>
+<path class="flow" style="animation-delay:0.0s" d="M900 160 L760 70" stroke="#a78bfa" stroke-width="2" stroke-opacity=".75" fill="none"/><path class="flow" style="animation-delay:0.4s" d="M900 160 L1060 72" stroke="#38bdf8" stroke-width="2" stroke-opacity=".75" fill="none"/><path class="flow" style="animation-delay:0.8s" d="M900 160 L1072 246" stroke="#fbbf24" stroke-width="2" stroke-opacity=".75" fill="none"/><path class="flow" style="animation-delay:1.2000000000000002s" d="M900 160 L748 252" stroke="#4ade80" stroke-width="2" stroke-opacity=".75" fill="none"/><path class="flow" style="animation-delay:1.6s" d="M900 160 L640 160" stroke="#f472b6" stroke-width="2" stroke-opacity=".75" fill="none"/>
+<g class="pulse"><circle cx="900" cy="160" r="46" fill="#0b1220" stroke="#a78bfa" stroke-width="3"/></g>
+<text x="900" y="167" text-anchor="middle" font-size="20" font-weight="700" fill="#e6edf7">Agent</text>
+<rect x="732.5" y="53" width="55" height="34" rx="17" fill="#0b1220" stroke="#a78bfa" stroke-width="2"/><text x="760" y="75" text-anchor="middle" font-size="14" font-weight="600" fill="#a78bfa">LLM</text><rect x="1023.5" y="55" width="73" height="34" rx="17" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/><text x="1060" y="77" text-anchor="middle" font-size="14" font-weight="600" fill="#38bdf8">Tools</text><rect x="1031.0" y="229" width="82" height="34" rx="17" fill="#0b1220" stroke="#fbbf24" stroke-width="2"/><text x="1072" y="251" text-anchor="middle" font-size="14" font-weight="600" fill="#fbbf24">Memory</text><rect x="707.0" y="235" width="82" height="34" rx="17" fill="#0b1220" stroke="#4ade80" stroke-width="2"/><text x="748" y="257" text-anchor="middle" font-size="14" font-weight="600" fill="#4ade80">Search</text><rect x="612.5" y="143" width="55" height="34" rx="17" fill="#0b1220" stroke="#f472b6" stroke-width="2"/><text x="640" y="165" text-anchor="middle" font-size="14" font-weight="600" fill="#f472b6">RAG</text>
+</g>
+</svg>
